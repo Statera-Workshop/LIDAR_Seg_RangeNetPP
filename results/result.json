@@ -1,0 +1,17 @@
+{
+ "name": "scn4_rangenetpp",
+ "group": "P4_SCENE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference: position prior (labels of another scan)",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.4089,
+ "chance": 0.242,
+ "first10_loss": 0.59284,
+ "last10_loss": 0.29388,
+ "gpu_h": 0.026,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 08:11",
+ "notes": "RangeNet++ (Milioto et al. 2019): 2D encoder-decoder on the spherical range image, predictions returned to all points with a k-nearest-neighbour vote in range. Workshop: 64 x 512 image of the front view, small residual encoder; class IoU [0.955, 0.423, 0.233, 0.024], reference [0.919, 0.046, 0.002, 0.001]; 8000 steps, batch 8; peak VRAM 2.3 GiB; seed 777"
+}
